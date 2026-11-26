@@ -21,6 +21,13 @@ Free tools a UK removals firm or man and van business's AI assistant uses on the
 
 Every tool carries a plain title and the read-only, destructive and open-world hints, so your AI app can ask before anything that changes data.
 
+## Skills
+
+The server also serves ready playbooks over the MCP Skills extension (`skills/list`, `resources/read`), so an AI app that supports skills can follow them:
+
+- **quote-a-move**: Turn a customer's moving enquiry into a priced quote for a UK removals firm or man and van business: size the move, pick the vehicle and crew, price it between two postcodes with access, packing and dismantling, flag London and Clean Air Zone charges, and write the quote for the customer. Use when a firm says "quote this move", pastes an enquiry, or gives two postcodes and a property.
+- **storage-and-moving-plan**: Plan a move with storage in between for a UK removals customer (chain break, renovation, gap between completion dates): size the storage unit or containers and the monthly cost, price the move into storage and the move out, and give the customer a dated moving checklist. Use when a firm says the customer needs storage, or the move out and move in dates differ.
+
 ## Connect
 
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.

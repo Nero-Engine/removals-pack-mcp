@@ -1,0 +1,12 @@
+{
+  "name": "removals-pack",
+  "version": "1.0.0",
+  "description": "Move volume, van size, quotes by postcode, storage and checklists for UK removals firms' AI",
+  "mcpServers": {
+    "removals-pack": {
+      "httpUrl": "https://removals-pack.nerolabs.workers.dev/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

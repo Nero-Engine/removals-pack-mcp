@@ -1,7 +1,5 @@
 # Removals Pack
 
-[![Removals Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack)
-
 Free tools a UK removals firm or man and van business's AI assistant uses on the job: move volume, boxes and van or lorry size, a crew, hours and price range quote between two postcodes, storage unit size and cost, and a customer moving checklist.
 
 **Endpoint:** `https://removals-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -19,6 +17,8 @@ Free tools a UK removals firm or man and van business's AI assistant uses on the
 | `quote_move` | Move quote: crew, hours and price range. Prices a move between two UK postcodes. |
 | `storage_estimate` | Storage unit size and cost. Works out storage for a move: the self storage unit in square feet (from 10 to 500 sq ft) or the number of removals storage containers, with the monthly and total cost from the firm's own rate. |
 | `move_checklist` | Customer moving checklist. Makes a customer facing moving checklist from 8 weeks before to after the move, in plain words the firm can send as it is: decluttering, boxes, parking and lift booking, utilities, Royal Mail redirection, council tax, DVLA licence and V5C, electoral registe... |
+| `waste_carrier_check` | Live check of the Environment Agency waste carrier register. Searches the Environment Agency public register of waste carriers, brokers and dealers (England) live, by registration number (for example CBDU123456) or business name with an optional postcode. |
+| `move_day_check` | Live move day check of both addresses. Takes the from and to postcodes and looks them up live: each address's council (for parking bay suspensions) and nation, the straight line miles between them, whether the move crosses nations, and live Environment Agency flood warnings within 5 km of each a... |
 | `trade_profile` | Check the removals firm's business details. Checks the removals firm's own business details (Nero Trade Profile v1: trading name, Companies House number, trade body and number such as BAR or NGRS, postcode, contact, Nero Work services) and returns them cleaned, with a stable `nero_trade_ref` computed... |
 
 Every tool carries a plain title and the read-only, destructive and open-world hints, so your AI app can ask before anything that changes data.
@@ -35,8 +35,6 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http removals-pack https://removals-pack.nerolabs.workers.dev/mcp`
-- **Cline:** add `"removals-pack": { "type": "streamableHttp", "url": "https://removals-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
-- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/removals-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json

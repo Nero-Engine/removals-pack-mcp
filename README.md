@@ -1,5 +1,7 @@
 # Removals Pack
 
+[![Removals Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack)
+
 Free tools a UK removals firm or man and van business's AI assistant uses on the job: move volume, boxes and van or lorry size, a crew, hours and price range quote between two postcodes, storage unit size and cost, and a customer moving checklist.
 
 **Endpoint:** `https://removals-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)

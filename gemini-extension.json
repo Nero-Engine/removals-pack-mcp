@@ -1,6 +1,6 @@
 {
   "name": "removals-pack",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Live waste carrier register and move day flood and council checks, plus UK removals quotes",
   "mcpServers": {
     "removals-pack": {

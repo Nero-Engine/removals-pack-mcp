@@ -1,5 +1,7 @@
 # Removals Pack
 
+[![Removals Pack MCP connector](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nero-Engine/removals-pack)
+
 Free tools a UK removals firm or man and van business's AI assistant uses on the job: move volume, boxes and van or lorry size, a crew, hours and price range quote between two postcodes, storage unit size and cost, and a customer moving checklist.
 
 **Endpoint:** `https://removals-pack.nerolabs.workers.dev/mcp` (MCP, Streamable HTTP)
@@ -35,6 +37,8 @@ The server also serves ready playbooks over the MCP Skills extension (`skills/li
 - **Claude (web or desktop):** Settings, Connectors, Add custom connector, paste the endpoint.
 - **ChatGPT:** Settings, Apps and connectors, Advanced settings, switch on Developer mode, then Create, paste the endpoint, No authentication.
 - **Claude Code:** `claude mcp add --transport http removals-pack https://removals-pack.nerolabs.workers.dev/mcp`
+- **Cline:** add `"removals-pack": { "type": "streamableHttp", "url": "https://removals-pack.nerolabs.workers.dev/mcp" }` under `mcpServers` in cline_mcp_settings.json (see llms-install.md).
+- **Gemini CLI:** `gemini extensions install https://github.com/Nero-Engine/removals-pack-mcp`
 - **Cursor, VS Code, Windsurf and others:**
 
 ```json
